@@ -1,0 +1,164 @@
+DOCUMENT 07 – 8-WEEK BACKEND DEVELOPER INTERVIEW PREPARATION ROADMAP
+Objective: Prepare for modern Backend Developer interviews covering Node.js, NestJS, databases, system design, coding, production engineering and project discussions.
+
+Recommended daily study time: 2–3 hours.
+Week 1 – Backend Fundamentals
+Foundation
+Day	Topics
+Day 1	HTTP, HTTPS, DNS and request lifecycle
+Day 2	REST API design and HTTP methods
+Day 3	Status codes, pagination and API versioning
+Day 4	Authentication, JWT and OAuth
+Day 5	Authorization, RBAC and API security
+Day 6	API validation, exception handling and testing
+
+Practical assignment:
+
+Build a simple user-management REST API with:
+- Registration and login.
+- JWT authentication.
+- Role-based authorization.
+- CRUD APIs.
+- Pagination and filtering.
+- DTO validation.
+End-of-week target: Explain the complete lifecycle of an API request and how authentication and authorization work.
+Week 2 – JavaScript, TypeScript and Node.js
+Core Runtime
+Day	Topics
+Day 1	JavaScript scope, closures, hoisting and this
+Day 2	Promises, async/await and event loop
+Day 3	Microtasks, macrotasks and asynchronous execution
+Day 4	Node.js architecture, libuv and non-blocking I/O
+Day 5	Streams, buffers and worker threads
+Day 6	Memory leaks, garbage collection and performance
+
+Practical assignment:
+- Implement async retry logic.
+- Process a large CSV file using streams.
+- Write a small worker-thread example.
+- Debug an event-loop blocking example.
+End-of-week target: Explain how Node.js handles concurrent requests despite JavaScript execution being single-threaded on the main event loop.
+Week 3 – NestJS and Backend Architecture
+Framework Expertise
+Day	Topics
+Day 1	Modules, controllers and providers
+Day 2	Dependency injection and provider scopes
+Day 3	Middleware, guards and decorators
+Day 4	Pipes, interceptors and exception filters
+Day 5	Authentication, RBAC and project architecture
+Day 6	Unit testing, integration testing and e2e testing
+
+Practical assignment:
+
+Create a NestJS application with:
+- Auth module.
+- User module.
+- Role module.
+- Permission module.
+- JWT authentication.
+- Custom authorization guard.
+- Global validation and exception handling.
+End-of-week target: Explain the NestJS request lifecycle and justify the responsibility of each component.
+Week 4 – Database Engineering
+Database Depth
+Day	Topics
+Day 1	SQL joins, grouping and subqueries
+Day 2	Indexing and query optimization
+Day 3	Transactions and ACID
+Day 4	Isolation levels, locks and deadlocks
+Day 5	MongoDB aggregation and indexing
+Day 6	Redis, caching and cache invalidation
+
+Practical assignment:
+
+Design and implement:
+- Customer table.
+- Wallet table.
+- Reward catalog table.
+- Reward transaction table.
+- Role and permission tables.
+Practice concurrent wallet redemption and explain how you prevent negative balances and duplicate transactions.
+
+End-of-week target: Explain how you identify a slow query, optimize it and maintain database consistency.
+Week 5 – System Design
+Architecture
+Day	Topics
+Day 1	Functional and non-functional requirements
+Day 2	Monolithic vs microservices architecture
+Day 3	Load balancing and horizontal scaling
+Day 4	Caching and database scaling
+Day 5	Message queues and asynchronous processing
+Day 6	Distributed systems, reliability and failure handling
+
+Practical assignment:
+
+Design these systems:
+1. URL shortener.
+2. Notification service.
+3. Loyalty management platform.
+4. E-commerce backend.
+5. Employee attendance integration.
+For each design, explain:
+- APIs.
+- Database schema.
+- Architecture diagram.
+- Data flow.
+- Scaling strategy.
+- Failure handling.
+End-of-week target: Complete a 30–45-minute system design discussion without immediately jumping to technology choices.
+Week 6 – DevOps, Deployment and Production Engineering
+Production Skills
+Day	Topics
+Day 1	Docker images, containers and Docker Compose
+Day 2	Linux commands and process management
+Day 3	PM2 and Nginx
+Day 4	CI/CD and deployment strategies
+Day 5	Winston, Loki and Grafana
+Day 6	Production debugging and monitoring
+
+Practical assignment:
+
+Revisit your actual hybrid deployment:
+- NestJS running through PM2.
+- Loki and Grafana running through Docker Compose.
+- Nginx reverse proxy.
+- Winston logging.
+- Environment variables.
+- Production restart and deployment process.
+Prepare to explain why this architecture was chosen and what its limitations are.
+
+End-of-week target: Explain how you deploy, monitor, troubleshoot and maintain a backend service in production.
+Week 7 – Coding and Project Deep Dive
+Interview Practice
+Day	Topics
+Day 1	Arrays, strings and hash maps
+Day 2	Stack, queue and linked lists
+Day 3	Sorting, searching and recursion
+Day 4	SQL coding problems
+Day 5	Practical backend coding
+Day 6	Project architecture and behavioral questions
+
+Practical assignment:
+- Solve 2 coding problems daily.
+- Solve 3 SQL questions daily.
+- Explain your Loyalty System architecture.
+- Explain your Workday Middleware architecture.
+- Explain your hybrid deployment.
+- Prepare four STAR behavioral stories.
+End-of-week target: Explain every major resume bullet in depth and solve basic-to-intermediate coding problems independently.
+Week 8 – Mock Interviews and Final Revision
+Interview Readiness
+Day	Mock interview
+Day 1	Backend fundamentals
+Day 2	JavaScript and Node.js
+Day 3	NestJS and architecture
+Day 4	Database and SQL
+Day 5	System design
+Day 6	Project deep dive and behavioral
+
+On each day:
+1. Answer questions without notes.
+2. Identify concepts you cannot explain.
+3. Revise those concepts.
+4. Answer the same questions again.
+5. Practice follow-up questions.
